@@ -1,1 +1,1 @@
-###, ###, ### ### [###] THIS IS NOT THE PAWN SHOP?
+###, ###, ### ### [###] GOOD KNOW THIS PERSON SHOW UP SOON?
