@@ -2,7 +2,7 @@
        I MEAN MIN WAGE 9.50/HR
                         X38
                        ------
-
+OR, $360,000 APPRX A YEAR?
 NO, I THINK YOU UNDERSTAND CLEARLY 4.25/HR MIN WAGE 1993?                               X38
                                     -----
    
